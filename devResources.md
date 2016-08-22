@@ -1,2 +1,8 @@
 Angular Style guide we need to follow.
 https://github.com/johnpapa/angular-styleguide/blob/master/a1/README.md
+
+Webpack
+https://community.nitrous.io/tutorials/getting-started-with-webpack
+https://github.com/petehunt/webpack-howto
+https://seesparkbox.com/foundry/write_better_frontend_modules_with_webpack
+
