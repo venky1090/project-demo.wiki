@@ -6,3 +6,6 @@ https://community.nitrous.io/tutorials/getting-started-with-webpack
 https://github.com/petehunt/webpack-howto
 https://seesparkbox.com/foundry/write_better_frontend_modules_with_webpack
 
+Project structure being used
+https://github.com/stukh/generator-angular-webpack-es6#readme
+
