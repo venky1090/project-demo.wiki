@@ -9,3 +9,6 @@ https://seesparkbox.com/foundry/write_better_frontend_modules_with_webpack
 Project structure being used
 https://github.com/stukh/generator-angular-webpack-es6#readme
 
+## Build requirements
+Code is eslint enabled. use linter-eslint package in for atom ide
+In atom ide use ctrl + shift + p and type eslint to fix errors.
